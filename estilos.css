@@ -1,0 +1,61 @@
+div{
+    padding: 20px;
+background-color: rgb(43, 0, 255);
+border-radius: 10px;
+box-shadow: 5px 5px 5px rgb(11, 12, 12);
+display: flex;
+flex-direction: row;
+}
+h1{
+color: #15d8e6;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-align: center;
+
+}
+img{
+width: 180px;
+
+}
+.div{
+   padding: 20px;
+background-color: rgb(7, 143, 221);
+border-radius: 10px;
+box-shadow: 5px 5px 5px rgb(11, 12, 12);
+display: flex;
+flex-direction: row;
+
+}
+
+.imagen{
+
+    text-align: center;
+    background-color: rgb(233, 241, 4);
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.menu{
+    background-color: black;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.menu a{
+text-decoration: none;
+color: #03f7e2;
+display: block;
+padding: 1000xp;
+margin: 500xp;
+}
+
+.menu ul{
+list-style: none;
+
+}
+
+.menu li{
+position: relative;
+}
+
+.menu ul li a:hover{
+background-color: aqua;
+
+}
